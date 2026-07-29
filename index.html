@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endividamento Rural 2026 | Marcio Roque Advogados</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{
+            font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+            background:#f8f6f0;color:#1a1a1a;line-height:1.6
+        }
+        .container{max-width:1120px;margin:0 auto;padding:0 24px}
+        .header{background:#1a5c2a;padding:16px 0;position:sticky;top:0;z-index:100}
+        .header .container{display:flex;align-items:center;justify-content:space-between}
+        .logo{display:flex;align-items:center;gap:12px}
+        .logo-icon{width:48px;height:48px;background:#c8a45c;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#1a5c2a;font-weight:800;font-size:20px}
+        .logo-text{color:#fff;font-size:14px;font-weight:600;letter-spacing:1px}
+        .logo-text span{display:block;font-size:10px;font-weight:400;opacity:.8}
+        .nav{display:flex;gap:24px;align-items:center}
+        .nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:500;opacity:.9;transition:opacity .2s}
+        .nav a:hover{opacity:1}
+        .nav a.cta-nav{background:#c8a45c;padding:8px 20px;border-radius:6px;opacity:1;font-weight:600}
+        .mobile-btn{display:none;background:none;border:none;color:#fff;font-size:28px;cursor:pointer}
+        @media(max-width:768px){
+            .nav{display:none;position:absolute;top:80px;left:0;right:0;background:#1a5c2a;flex-direction:column;padding:24px;gap:16px}
+            .nav.open{display:flex}
+            .mobile-btn{display:block}
+        }
+        .hero{padding:80px 0 60px;text-align:center}
+        .badge{display:inline-block;background:#c8a45c;color:#1a5c2a;font-size:12px;font-weight:700;letter-spacing:2px;padding:6px 16px;border-radius:20px;margin-bottom:24px}
+        .hero .date-badge{display:inline-block;background:#e8e0d0;color:#8a7a5a;font-size:13px;font-weight:600;padding:6px 16px;border-radius:6px;margin-bottom:20px}
+        .hero h1{font-size:38px;font-weight:800;line-height:1.2;max-width:800px;margin:0 auto 20px;color:#1a1a1a}
+        .hero p{font-size:18px;color:#555;max-width:700px;margin:0 auto 32px}
+        .btn-green{display:inline-block;background:#1a5c2a;color:#fff;padding:16px 40px;border-radius:8px;text-decoration:none;font-weight:700;font-size:18px;transition:background .3s}
+        .btn-green:hover{background:#0f3d1a}
+        .btn-outline{display:inline-block;background:transparent;color:#1a5c2a;border:2px solid #1a5c2a;padding:14px 36px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px;transition:all .3s;margin-left:12px}
+        .btn-outline:hover{background:#1a5c2a;color:#fff}
+        @media(max-width:768px){.hero h1{font-size:26px}.btn-outline{margin-left:0;margin-top:12px;display:inline-block}}
+        .stats-bar{background:#1a5c2a;color:#fff;padding:32px 0;display:flex;justify-content:center;gap:48px;flex-wrap:wrap}
+        .stat-item{text-align:center}
+        .stat-item .num{font-size:36px;font-weight:800;color:#c8a45c}
+        .stat-item .label{font-size:14px;opacity:.8;margin-top:4px}
+        section{padding:64px 0}
+        .section-title{font-size:28px;font-weight:700;margin-bottom:16px;color:#1a1a1a}
+        .section-sub{color:#666;font-size:16px;max-width:700px;margin-bottom:32px}
+        .article-content{max-width:800px;margin:0 auto}
+        .article-content p{font-size:16px;color:#444;margin-bottom:20px;line-height:1.8}
+        .article-content h3{font-size:22px;font-weight:700;color:#1a5c2a;margin:40px 0 16px}
+        .article-content .highlight-box{background:#e8f0e4;border-left:4px solid #1a5c2a;padding:24px;border-radius:0 8px 8px 0;margin:24px 0;font-style:italic;color:#333;font-size:15px;line-height:1.7}
+        .article-content .alert-box{background:#fff3e0;border-left:4px solid #c8a45c;padding:20px 24px;border-radius:0 8px 8px 0;margin:24px 0}
+        .article-content .alert-box strong{color:#8a6a2a}
+        .article-content ul{margin:16px 0 24px 24px}
+        .article-content ul li{font-size:15px;color:#444;margin-bottom:10px;line-height:1.6}
+        .article-content .numero{font-weight:700;color:#1a5c2a}
+        .cta-mid{background:#1a5c2a;color:#fff;text-align:center;padding:48px 0}
+        .cta-mid h2{font-size:28px;font-weight:700;margin-bottom:12px}
+        .cta-mid p{font-size:16px;opacity:.85;margin-bottom:24px;max-width:600px;margin-left:auto;margin-right:auto}
+        .cta-mid .btn-green{background:#c8a45c;color:#1a5c2a}
+        .cta-mid .btn-green:hover{background:#b8943c}
+        .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+        .contact-info h3{font-size:24px;margin-bottom:16px;color:#1a5c2a}
+        .contact-info p{font-size:15px;color:#555;margin-bottom:8px}
+        .contact-info .btn-green{display:inline-block;background:#1a5c2a;color:#fff;padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:700;margin-top:16px;transition:background .3s}
+        .contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:12px 16px;border:1px solid #ddd;border-radius:8px;font-size:14px;margin-bottom:16px;font-family:inherit;background:#fff}
+        .contact-form textarea{height:100px;resize:vertical}
+        .contact-form .btn-submit{background:#1a5c2a;color:#fff;border:none;padding:14px 32px;border-radius:8px;font-size:16px;font-weight:700;cursor:pointer;width:100%;transition:background .3s}
+        .contact-form .btn-submit:hover{background:#0f3d1a}
+        @media(max-width:768px){.contact-grid{grid-template-columns:1fr}}
+        .faq-item{background:#fff;border-radius:8px;margin-bottom:12px;box-shadow:0 1px 6px rgba(0,0,0,.04)}
+        .faq-question{padding:20px 24px;font-weight:600;font-size:16px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none}
+        .faq-question::after{content:'+';font-size:22px;color:#1a5c2a;transition:transform .2s}
+        .faq-item.open .faq-question::after{content:'−'}
+        .faq-answer{padding:0 24px 20px;font-size:14px;color:#555;display:none}
+        .faq-item.open .faq-answer{display:block}
+        .footer{background:#1a5c2a;color:#fff;padding:40px 0;text-align:center}
+        .footer p{font-size:14px;opacity:.8;margin-bottom:4px}
+        .footer a{color:#c8a45c;text-decoration:none}
+        .footer .copy{margin-top:16px;font-size:12px;opacity:.6}
+        .whats-sticky{position:fixed;bottom:24px;right:24px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 4px 16px rgba(37,211,102,.4);z-index:200;transition:transform .2s}
+        .whats-sticky:hover{transform:scale(1.1)}
+        .success-msg{display:none;background:#d4edda;color:#155724;border:1px solid #c3e6cb;border-radius:8px;padding:20px 24px;margin-bottom:16px;text-align:center;font-weight:600}
+        .success-msg.show{display:block}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">MR</div>
+                <div class="logo-text">MARCIO ROQUE ADVOGADOS<span>DIREITO AGRÁRIO</span></div>
+            </div>
+            <button class="mobile-btn" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+            <nav class="nav">
+                <a href="#cenario">Cenário</a>
+                <a href="#direitos">Seus Direitos</a>
+                <a href="#orientacoes">Orientações</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contato" class="cta-nav">Fale Conosco</a>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <div class="badge">ENDIVIDAMENTO RURAL 2026</div>
+            <div class="date-badge">📅 29 de maio de 2026</div>
+            <h1>O Rural em 2026: Cenário Crítico e Caminhos Legais para o Produtor</h1>
+            <p>Com inadimplência recorde de <strong>7,3%</strong> e pressão sobre a safra, produtores buscam alternativas entre renegociação e proteção judicial. Entenda seus direitos.</p>
+            <a href="https://wa.me/5544999791256" class="btn-green">Falar com Especialista</a>
+            <a href="#cenario" class="btn-outline">Ler Artigo ↓</a>
+        </div>
+    </section>
+    <div class="stats-bar">
+        <div class="stat-item"><div class="num">7,3%</div><div class="label">Inadimplência Rural (Jan/2026)</div></div>
+        <div class="stat-item"><div class="num">20+</div><div class="label">Anos de Experiência</div></div>
+        <div class="stat-item"><div class="num">Milhares</div><div class="label">Produtores Atendidos</div></div>
+        <div class="stat-item"><div class="num">98%</div><div class="label">Casos de Sucesso</div></div>
+    </div>
+    <section id="cenario">
+        <div class="container">
+            <div class="article-content">
+                <h2 class="section-title">Contexto do Endividamento Rural em 2026</h2>
+                <p>O ano de 2026 marca um dos períodos mais desafiadores para o agronegócio brasileiro em termos de saúde financeira dos produtores rurais. A <strong>inadimplência no crédito rural atingiu 7,3% em janeiro de 2026</strong>, o maior nível registrado nos últimos anos, segundo dados do sistema financeiro nacional.</p>
+                <p>A combinação de fatores adversos criou um ambiente de endividamento generalizado. De um lado, os <strong>preços das principais commodities agrícolas</strong> permaneceram em patamares baixos no mercado internacional. Do outro, os <strong>custos de insumos</strong> — fertilizantes, defensivos, combustíveis e frete — continuaram elevados.</p>
+                <p>A política monetária de <strong>juros altos</strong> encareceu o custo do crédito rural, enquanto <strong>eventos climáticos extremos</strong> — como estiagens prolongadas no Sul e chuvas intensas no Centro-Oeste — comprometeram safras e inviabilizaram o cumprimento dos cronogramas de pagamento.</p>
+                <div class="highlight-box">"O produtor não está inadimplente por má gestão na maioria dos casos. Ele está inadimplente porque a conta não fechou. Preço baixo, custo alto e clima imprevisível formam um triângulo que estrangula até o mais eficiente dos agricultores."</div>
+            </div>
+        </div>
+    </section>
+    <section class="cta-mid">
+        <div class="container">
+            <h2>Sua Dívida Rural Tem Solução</h2>
+            <p>Há mais de 20 anos protegendo produtores rurais. Assessoria especializada em alongamento de dívidas, financiamento rural e defesa dos seus direitos.</p>
+            <a href="https://wa.me/5544999791256" class="btn-green">Falar com Especialista Agora</a>
+        </div>
+    </section>
+    <section id="direitos">
+        <div class="container">
+            <div class="article-content">
+                <h2 class="section-title">Direito à Prorrogação e ao Alongamento da Dívida</h2>
+                <p>Um dos principais instrumentos legais à disposição do produtor rural endividado é o <strong>direito à prorrogação das dívidas</strong> contraídas no âmbito do crédito rural. O <strong>Manual de Crédito Rural (MCR)</strong>, editado pelo Banco Central do Brasil, prevê expressamente essa possibilidade.</p>
+                <p>A <strong>Súmula 298 do Superior Tribunal de Justiça (STJ)</strong> consolida o entendimento jurisprudencial sobre a matéria:</p>
+                <div class="highlight-box">"O alongamento de dívida originada de crédito rural não constitui faculdade da instituição financeira, mas, direito do devedor nos termos da lei." — Súmula 298 do STJ</div>
+                <p>Na prática, o produtor que contratou financiamento para custeio, investimento ou comercialização tem o direito de solicitar o alongamento quando eventos imprevistos — como quebra de safra, queda abrupta de preços ou intempéries — impedirem o pagamento nas condições originalmente pactuadas.</p>
+                <div class="alert-box"><strong>⚠️ Atenção:</strong> A prorrogação não pode ser exigida sem prova do nexo entre a dificuldade e a atividade rural. O produtor deve reunir laudos técnicos, notas fiscais, declarações de sindicato rural e demais documentos que comprovem o impacto sobre sua produção.</div>
+                <h3>Proteção da Atividade Produtiva e dos Bens Essenciais</h3>
+                <p>As dívidas rurais não podem ser tratadas como dívidas comuns. O ordenamento jurídico reconhece que o crédito rural tem finalidade produtiva e, por isso, merece regime especial. Quando o banco busca a cobrança por meio de execução judicial, o produtor pode alegar a <strong>impenhorabilidade de bens essenciais</strong> ao exercício da atividade.</p>
+                <div class="alert-box"><strong>⚠️ Atenção:</strong> As instituições financeiras costumam desvirtuar os contratos de crédito rural — que possuem regramento específico — para contratos comuns de empréstimo, colocando o produtor em extrema desvantagem e risco de perder seus bens.</div>
+            </div>
+        </div>
+    </section>
+    <section id="orientacoes" style="background:#fff;">
+        <div class="container">
+            <div class="article-content">
+                <h2 class="section-title">Orientações Práticas ao Produtor Rural</h2>
+                <p>Diante do cenário atual, é fundamental que o produtor rural adote uma postura ativa e preventiva em relação ao endividamento:</p>
+                <h3><span class="numero">1.</span> Diagnóstico financeiro completo</h3>
+                <p>Levante todas as dívidas rurais (custeio, investimento, comercialização) e classifique por vencimento, tipo de garantia e credor.</p>
+                <h3><span class="numero">2.</span> Contate a instituição financeira antes do vencimento</h3>
+                <p>A renegociação é mais fácil quando o produtor procura o banco com antecedência.</p>
+                <h3><span class="numero">3.</span> Reúna documentação robusta</h3>
+                <ul>
+                    <li>Laudos técnicos de perda de safra (emitidos por engenheiro agrônomo)</li>
+                    <li>Notas fiscais de compra de insumos e venda da produção</li>
+                    <li>Declaração de sindicato rural, federação ou associação de classe</li>
+                    <li>Comprovantes de intempéries (boletins meteorológicos)</li>
+                    <li>Demonstrativo de fluxo de caixa da propriedade</li>
+                </ul>
+                <h3><span class="numero">4.</span> Busque orientação jurídica especializada</h3>
+                <p>Um advogado com experiência em direito agrário e crédito rural pode avaliar a viabilidade de requerer a prorrogação judicial, o alongamento extrajudicial ou medidas protetivas.</p>
+                <h3><span class="numero">5.</span> Acompanhe o calendário legislativo</h3>
+                <p>O Plano Safra 2026/27 tem início previsto para 1º de julho de 2026. Novas resoluções do CMN podem ampliar prazos ou reduzir juros.</p>
+                <h3><span class="numero">6.</span> Evite a mora desnecessária</h3>
+                <p>A simples inadimplência sem comunicação ao credor reduz as chances de acordo e expõe o produtor a protesto e execução judicial.</p>
+            </div>
+        </div>
+    </section>
+    <section class="cta-mid">
+        <div class="container">
+            <h2>Não Deixe Sua Dívida Virar Execução</h2>
+            <p>Uma conversa rápida pode salvar seu patrimônio rural. Nossa equipe está pronta para analisar seu caso.</p>
+            <a href="https://wa.me/5544999791256" class="btn-green">Falar com Especialista</a>
+        </div>
+    </section>
+    <section id="contato">
+        <div class="container">
+            <h2 class="section-title">Solicite uma Análise Gratuita</h2>
+            <p class="section-sub" style="max-width:600px;margin:0 auto 40px;text-align:center;color:#666">Preencha o formulário e nossa equipe entrará em contato para entender seu caso e apresentar as melhores soluções.</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Fale com a Gente</h3>
+                    <p>📞 <strong>(44) 99979-1256</strong></p>
+                    <p>✉️ contato@marcioroqueadvogados.com.br</p>
+                    <p>📍 Av. Espírito Santo, Nº 170, Zona 01<br>Cianorte-PR · CEP 87200-097</p>
+                    <a href="https://wa.me/5544999791256" class="btn-green">Fale pelo WhatsApp</a>
+                </div>
+                <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="702bba39-58ff-4b6c-ae23-1ac76f8351e6">
+                    <div id="form-success" class="success-msg">✅ Mensagem enviada com sucesso! Entraremos em contato em breve.</div>
+                    <input type="text" name="name" placeholder="Nome Completo *" required>
+                    <input type="tel" name="phone" placeholder="Telefone *" required>
+                    <input type="email" name="email" placeholder="E-mail">
+                    <input type="text" name="cidade" placeholder="Cidade">
+                    <select name="estado">
+                        <option>Estado</option>
+                        <option>PR</option><option>SC</option><option>RS</option><option>SP</option>
+                        <option>MS</option><option>MT</option><option>GO</option><option>MG</option>
+                        <option>BA</option><option>TO</option><option>PA</option><option>RO</option>
+                        <option>MA</option><option>PI</option><option>Outro</option>
+                    </select>
+                    <select name="tipo_divida">
+                        <option>Tipo de Dívida Rural</option>
+                        <option>PRONAF</option><option>Custeio</option>
+                        <option>Investimento</option><option>Comercialização</option><option>Outro</option>
+                    </select>
+                    <input type="text" name="banco" placeholder="Banco do Financiamento">
+                    <select name="valor_divida">
+                        <option>Valor da Dívida</option>
+                        <option>Até R$ 50 mil</option>
+                        <option>R$ 50 mil a R$ 150 mil</option>
+                        <option>R$ 150 mil a R$ 500 mil</option>
+                        <option>R$ 500 mil a R$ 1 milhão</option>
+                        <option>Acima de R$ 1 milhão</option>
+                    </select>
+                    <textarea name="mensagem" placeholder="Mensagem (opcional)"></textarea>
+                    <input type="hidden" name="subject" value="Novo lead - Endividamento Rural 2026">
+                    <input type="hidden" name="from_name" value="Landing Page - Endividamento Rural 2026">
+                    <button type="submit" class="btn-submit">Solicitar Análise</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section id="faq" style="background:#fff;">
+        <div class="container">
+            <h2 class="section-title" style="text-align:center">Perguntas Frequentes</h2>
+            <p class="section-sub" style="text-align:center;max-width:600px;margin:0 auto 40px">Tire suas dúvidas sobre o endividamento rural em 2026.</p>
+            <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">O que fazer se minha dívida rural já venceu?</div><div class="faq-answer">Mesmo com a dívida vencida, é possível buscar a renegociação. O ideal é procurar um advogado especializado para avaliar as melhores estratégias, que podem incluir o pedido de alongamento com base no MCR ou medidas judiciais para proteger bens essenciais.</div></div>
+            <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">O banco pode tomar meu imóvel rural?</div><div class="faq-answer">Sim, se houver execução judicial da dívida. Porém, a lei protege os bens essenciais à atividade produtiva. Com a orientação jurídica correta, é possível alegar a impenhorabilidade de maquinários, implementos e da propriedade rural.</div></div>
+            <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">O que é o Desenrola Rural?</div><div class="faq-answer">É um programa que incentiva as instituições financeiras a renegociarem dívidas rurais sem cobrança de multa, mora e encargos por inadimplência, desde que o produtor demonstre capacidade de retomada dos pagamentos.</div></div>
+            <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Quais documentos comprovam a dificuldade financeira?</div><div class="faq-answer">Laudos técnicos de perda de safra, notas fiscais de insumos e venda, declaração de sindicato rural, boletins meteorológicos e demonstrativo de fluxo de caixa da propriedade.</div></div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <p><strong>Marcio Roque Advogados</strong></p>
+            <p>Av. Espírito Santo, Nº 170, Zona 01 — Cianorte-PR · CEP 87200-097</p>
+            <p>📞 <a href="https://wa.me/5544999791256">(44) 99979-1256</a> | ✉️ contato@marcioroqueadvogados.com.br</p>
+            <p class="copy">© 2026 Marcio Roque Advogados. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <a href="https://wa.me/5544999791256" class="whats-sticky" target="_blank">💬</a>
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){e.preventDefault();const t=document.querySelector(this.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})})});
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            const btn = this.querySelector('.btn-submit');
+            btn.textContent = 'Enviando...';
+            btn.disabled = true;
+        });
+    </script>
+</body>
+</html>
